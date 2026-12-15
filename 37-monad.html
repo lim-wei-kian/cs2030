@@ -8,7 +8,7 @@
       
       
       
-        <link rel="canonical" href="https://nus-cs2030s.github.io/2627-s1/37-monad.html">
+        <link rel="canonical" href="https://nus-cs2030.github.io/2627-s1/37-monad.html">
       
       
         <link rel="prev" href="36-logger.html">
@@ -25,7 +25,7 @@
     
     
       
-        <title>37. Monad - CS2030S Programming Methodology II</title>
+        <title>37. Monad - CS2030 Programming Methodology II</title>
       
     
     
@@ -98,7 +98,7 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="index.html" title="CS2030S Programming Methodology II" class="md-header__button md-logo" aria-label="CS2030S Programming Methodology II" data-md-component="logo">
+    <a href="index.html" title="CS2030 Programming Methodology II" class="md-header__button md-logo" aria-label="CS2030 Programming Methodology II" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -112,7 +112,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            CS2030S Programming Methodology II
+            CS2030 Programming Methodology II
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -224,13 +224,13 @@
 
 <nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="index.html" title="CS2030S Programming Methodology II" class="md-nav__button md-logo" aria-label="CS2030S Programming Methodology II" data-md-component="logo">
+    <a href="index.html" title="CS2030 Programming Methodology II" class="md-nav__button md-logo" aria-label="CS2030 Programming Methodology II" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
-    CS2030S Programming Methodology II
+    CS2030 Programming Methodology II
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -2538,7 +2538,7 @@
 <li>preserving identity: <code>functor.map(x -&gt; x)</code> is the same as <code>functor</code></li>
 <li>preserving composition: <code>functor.map(x -&gt; f(x)).map(x -&gt; g(x))</code> is the same as <code>functor.map(x -&gt; g(f(x))</code>. </li>
 </ul>
-<p>Our classes from <code>cs2030s.fp</code>, <code>Lazy&lt;T&gt;</code>, <code>Maybe&lt;T&gt;</code>, and <code>InfiniteList&lt;T&gt;</code> are functors as well.</p>
+<p>Our classes from <code>cs2030.fp</code>, <code>Lazy&lt;T&gt;</code>, <code>Maybe&lt;T&gt;</code>, and <code>InfiniteList&lt;T&gt;</code> are functors as well.</p>
 <h2 id="monads-and-functors-in-other-languages">Monads and Functors in Other Languages</h2>
 <p>Although we have explored monads through Java, monads are a language-independent abstraction for structuring computations that carry additional context or effects.</p>
 <p>In purely functional languages such as Haskell, monads play a central role. Because functions in Haskell are not allowed to produce side effects directly, monads provide a disciplined way to model effects such as failures, state, and input/output.  In other languages such as Scala, monads appear in everyday programming.  Collections, futures, and other abstractions support operations analogous to <code>map</code> and <code>flatMap</code>, allowing programmers to write chained computations in a clear, imperative-looking style, while still relying on the same monadic laws underneath.</p>

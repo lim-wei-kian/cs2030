@@ -8,7 +8,7 @@
       
       
       
-        <link rel="canonical" href="https://nus-cs2030s.github.io/2627-s1/25-erasure.html">
+        <link rel="canonical" href="https://nus-cs2030.github.io/2627-s1/25-erasure.html">
       
       
         <link rel="prev" href="24-generics.html">
@@ -25,7 +25,7 @@
     
     
       
-        <title>25. Type Erasure - CS2030S Programming Methodology II</title>
+        <title>25. Type Erasure - CS2030 Programming Methodology II</title>
       
     
     
@@ -98,7 +98,7 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="index.html" title="CS2030S Programming Methodology II" class="md-header__button md-logo" aria-label="CS2030S Programming Methodology II" data-md-component="logo">
+    <a href="index.html" title="CS2030 Programming Methodology II" class="md-header__button md-logo" aria-label="CS2030 Programming Methodology II" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -112,7 +112,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            CS2030S Programming Methodology II
+            CS2030 Programming Methodology II
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -224,13 +224,13 @@
 
 <nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="index.html" title="CS2030S Programming Methodology II" class="md-nav__button md-logo" aria-label="CS2030S Programming Methodology II" data-md-component="logo">
+    <a href="index.html" title="CS2030 Programming Methodology II" class="md-nav__button md-logo" aria-label="CS2030 Programming Methodology II" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
-    CS2030S Programming Methodology II
+    CS2030 Programming Methodology II
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -2548,7 +2548,7 @@ and thus, the compiler will complain about duplicate methods.  This shows that m
 <p>The two methods now have different descriptors: <code>void get(Object)</code> and <code>void get(String)</code>, violating the rule for overriding.  More importantly, method invocation will not work correctly.  Consider the following method invocation.</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
 <span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">Box</span><span class="o">&lt;</span><span class="n">String</span><span class="o">&gt;</span><span class="w"> </span><span class="n">box</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">StringBox</span><span class="p">();</span>
-<span class="n">box</span><span class="p">.</span><span class="na">get</span><span class="p">(</span><span class="s">"CS2030S"</span><span class="p">);</span>
+<span class="n">box</span><span class="p">.</span><span class="na">get</span><span class="p">(</span><span class="s">"CS2030"</span><span class="p">);</span>
 </code></pre></div></td></tr></table></div>
 <p>At compile time, invocation type determination stores the method descriptor <code>void get(T)</code>.  However, this descriptor does not exist at runtime as the type erased code is used at runtime.  To make generic works, the method descriptor <code>void get(Object)</code> is stored instead.</p>
 <p>At runtime, dynamic method lookup will not invoke <code>StringBox::get(String)</code> as it does not match <code>void get(Object)</code> and <code>Box::get(Object)</code> is invoked instead.  This breaks polymorphism.</p>

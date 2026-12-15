@@ -8,7 +8,7 @@
       
       
       
-        <link rel="canonical" href="https://nus-cs2030s.github.io/2627-s1/vim/setup.html">
+        <link rel="canonical" href="https://nus-cs2030.github.io/2627-s1/vim/setup.html">
       
       
         <link rel="prev" href="philosophy.html">
@@ -25,7 +25,7 @@
     
     
       
-        <title>Setup - CS2030S Programming Methodology II</title>
+        <title>Setup - CS2030 Programming Methodology II</title>
       
     
     
@@ -98,7 +98,7 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../index.html" title="CS2030S Programming Methodology II" class="md-header__button md-logo" aria-label="CS2030S Programming Methodology II" data-md-component="logo">
+    <a href="../index.html" title="CS2030 Programming Methodology II" class="md-header__button md-logo" aria-label="CS2030 Programming Methodology II" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -112,7 +112,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            CS2030S Programming Methodology II
+            CS2030 Programming Methodology II
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -224,13 +224,13 @@
 
 <nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../index.html" title="CS2030S Programming Methodology II" class="md-nav__button md-logo" aria-label="CS2030S Programming Methodology II" data-md-component="logo">
+    <a href="../index.html" title="CS2030 Programming Methodology II" class="md-nav__button md-logo" aria-label="CS2030 Programming Methodology II" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
-    CS2030S Programming Methodology II
+    CS2030 Programming Methodology II
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -2215,9 +2215,9 @@
 <p>For Vim, the <code>rc</code> file is called <code>.vimrc</code>.  The dot (<em>i.e.</em>, <code>.</code>) in the front of the file name carries a special meaning in Unix.  It means that this file is hidden &mdash; you won't see it when you <code>ls</code>.  Hiding the run command files prevent your home directory from being cluttered.  To tell <code>ls</code> to show the hidden files, use the <code>-a</code> flag</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>$<span class="w"> </span>ls<span class="w"> </span>-a
 </code></pre></div></td></tr></table></div>
-<p>We have created a <code>.vimrc</code> file, with CS2030S defaults, for your use.  This is the basis upon which you can build your own configuration. </p>
+<p>We have created a <code>.vimrc</code> file, with CS2030 defaults, for your use.  This is the basis upon which you can build your own configuration. </p>
 <p>To copy this file to your home directory on the PE nodes,</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>$<span class="w"> </span>cp<span class="w"> </span>/opt/course/cs2030s/.vimrc<span class="w"> </span>~
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>$<span class="w"> </span>cp<span class="w"> </span>/opt/course/cs2030/.vimrc<span class="w"> </span>~
 </code></pre></div></td></tr></table></div>
 <p>You can ask Vim to automatically back up the files that you edit.  This has been a lifesaver for me on multiple occasions.</p>
 <p>The default <code>.vimrc</code> contains the following two lines:</p>
@@ -2234,13 +2234,13 @@
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>$<span class="w"> </span>cp<span class="w"> </span>~/.backup/&lt;filename&gt;<span class="w"> </span>&lt;destination&gt;/&lt;filename&gt;
 </code></pre></div></td></tr></table></div>
 <h2 id="vim-extensions">Vim Extensions</h2>
-<p>CS2030S provides a minimal set of Vim extensions by default for your programming exercises and practical exams.  See the article on <a href="plugins.html">Vim extensions</a> for details.  </p>
-<p>Additional Vim extensions are installed under <code>~/.vim</code>.  To install these "official" CS2030S Vim extensions, you can copy the <code>.vim</code> from cs2030s's home directory to your home directory.  On the PE host, run:</p>
+<p>CS2030 provides a minimal set of Vim extensions by default for your programming exercises and practical exams.  See the article on <a href="plugins.html">Vim extensions</a> for details.  </p>
+<p>Additional Vim extensions are installed under <code>~/.vim</code>.  To install these "official" CS2030 Vim extensions, you can copy the <code>.vim</code> from cs2030's home directory to your home directory.  On the PE host, run:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
 <span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span>~/.vim
-cp<span class="w"> </span>-r<span class="w"> </span>/opt/course/cs2030s/.vim/*<span class="w"> </span>~/.vim
+cp<span class="w"> </span>-r<span class="w"> </span>/opt/course/cs2030/.vim/*<span class="w"> </span>~/.vim
 </code></pre></div></td></tr></table></div>
-<p>You can test out the different color schemes according to the <a href="plugins.html">instructions</a> to check if you have set up the extensions correctly.  The default CS2030S <code>.vimrc</code> uses the <code>molokai</code> color schemes.</p>
+<p>You can test out the different color schemes according to the <a href="plugins.html">instructions</a> to check if you have set up the extensions correctly.  The default CS2030 <code>.vimrc</code> uses the <code>molokai</code> color schemes.</p>
 
 
 

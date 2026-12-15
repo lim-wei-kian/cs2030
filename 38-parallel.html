@@ -8,7 +8,7 @@
       
       
       
-        <link rel="canonical" href="https://nus-cs2030s.github.io/2627-s1/38-parallel.html">
+        <link rel="canonical" href="https://nus-cs2030.github.io/2627-s1/38-parallel.html">
       
       
         <link rel="prev" href="37-monad.html">
@@ -25,7 +25,7 @@
     
     
       
-        <title>38. Parallel Streams - CS2030S Programming Methodology II</title>
+        <title>38. Parallel Streams - CS2030 Programming Methodology II</title>
       
     
     
@@ -98,7 +98,7 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="index.html" title="CS2030S Programming Methodology II" class="md-header__button md-logo" aria-label="CS2030S Programming Methodology II" data-md-component="logo">
+    <a href="index.html" title="CS2030 Programming Methodology II" class="md-header__button md-logo" aria-label="CS2030 Programming Methodology II" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -112,7 +112,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            CS2030S Programming Methodology II
+            CS2030 Programming Methodology II
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -224,13 +224,13 @@
 
 <nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="index.html" title="CS2030S Programming Methodology II" class="md-nav__button md-logo" aria-label="CS2030S Programming Methodology II" data-md-component="logo">
+    <a href="index.html" title="CS2030 Programming Methodology II" class="md-nav__button md-logo" aria-label="CS2030 Programming Methodology II" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
-    CS2030S Programming Methodology II
+    CS2030 Programming Methodology II
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -2348,7 +2348,7 @@
 <p>In this unit, we extend our study of streams by introducing parallel streams in Java. You will see how a small change to a stream pipeline can enable parallel execution, why this works naturally for some computations but not others, and how issues such as state, side effects, and ordering affect both correctness and performance. This unit brings together ideas from earlier discussions on immutability, side effects, and functional-style programming, and shows how they become essential when programs run in parallel.</p>
 </div>
 <h2 id="parallel-and-concurrent-programming">Parallel and Concurrent Programming</h2>
-<p>The programs that we have written in CS2030S so far execute <em>sequentially</em>.  At any one time, there is only one instruction of the program running on a processor.</p>
+<p>The programs that we have written in CS2030 so far execute <em>sequentially</em>.  At any one time, there is only one instruction of the program running on a processor.</p>
 <p>
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="299" viewBox="0 0 900 299" role="img" aria-label="Parallel flow graph (editable)">
   <style>
@@ -2662,7 +2662,7 @@
 <p>All parallel programs are concurrent, but not all concurrent programs are parallel.</p>
 <p>Modern computers have more than one core/processor<sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup>.  As such, the line between parallelism and concurrency is blurred.</p>
 <h3 id="parallel-computing">Parallel Computing</h3>
-<p>Parallel computing is one of the major topics in computer science.  One can teach a whole course (or a focus area) on this topic alone.  The goal of this lecture is not to cover it in-depth but is to expose students in CS2030S to the concept of parallel computing in relation to the Stream abstraction in Java.</p>
+<p>Parallel computing is one of the major topics in computer science.  One can teach a whole course (or a focus area) on this topic alone.  The goal of this lecture is not to cover it in-depth but is to expose students in CS2030 to the concept of parallel computing in relation to the Stream abstraction in Java.</p>
 <h2 id="parallel-stream">Parallel Stream</h2>
 <p>We have seen that the Java <code>Stream</code> class is a powerful and useful class for processing data in a declarative style.  But, we have not fully unleashed the power of <code>Stream</code>.  The neatest thing about <code>Stream</code> is that it allows parallel operations on the elements of the stream in one single line of code.</p>
 <p>Let's consider the following program that prints out all the prime numbers between 2,030,000 and 2,040,000.</p>

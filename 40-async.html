@@ -8,7 +8,7 @@
       
       
       
-        <link rel="canonical" href="https://nus-cs2030s.github.io/2627-s1/40-async.html">
+        <link rel="canonical" href="https://nus-cs2030.github.io/2627-s1/40-async.html">
       
       
         <link rel="prev" href="39-thread.html">
@@ -25,7 +25,7 @@
     
     
       
-        <title>40. Asynchronous Programming - CS2030S Programming Methodology II</title>
+        <title>40. Asynchronous Programming - CS2030 Programming Methodology II</title>
       
     
     
@@ -98,7 +98,7 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="index.html" title="CS2030S Programming Methodology II" class="md-header__button md-logo" aria-label="CS2030S Programming Methodology II" data-md-component="logo">
+    <a href="index.html" title="CS2030 Programming Methodology II" class="md-header__button md-logo" aria-label="CS2030 Programming Methodology II" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -112,7 +112,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            CS2030S Programming Methodology II
+            CS2030 Programming Methodology II
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -224,13 +224,13 @@
 
 <nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="index.html" title="CS2030S Programming Methodology II" class="md-nav__button md-logo" aria-label="CS2030S Programming Methodology II" data-md-component="logo">
+    <a href="index.html" title="CS2030 Programming Methodology II" class="md-nav__button md-logo" aria-label="CS2030 Programming Methodology II" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
-    CS2030S Programming Methodology II
+    CS2030 Programming Methodology II
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -2456,7 +2456,7 @@ which completes when both <code>b</code> and <code>c</code> complete.  Note that
 <span class="w">                 </span><span class="p">.</span><span class="na">thenApply</span><span class="p">(</span><span class="n">x</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">x</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span>
 <span class="w">                 </span><span class="p">.</span><span class="na">join</span><span class="p">();</span>
 </code></pre></div></td></tr></table></div>
-<p>Suppose we want to continue chaining our tasks despite exceptions.  We can use the <code>handle</code> method, to handle the exception.  The <code>handle</code> method takes in a <code>BiFunction</code> (similar to <code>cs2030s.fp.Combiner</code>).  The first parameter of the <code>BiFunction</code> is the value, the second is the exception.  The funtion's return value becomes the result of the new <code>CompletableFuture</code> returned by <code>handle</code>.</p>
+<p>Suppose we want to continue chaining our tasks despite exceptions.  We can use the <code>handle</code> method, to handle the exception.  The <code>handle</code> method takes in a <code>BiFunction</code> (similar to <code>cs2030.fp.Combiner</code>).  The first parameter of the <code>BiFunction</code> is the value, the second is the exception.  The funtion's return value becomes the result of the new <code>CompletableFuture</code> returned by <code>handle</code>.</p>
 <p>Only one of the two parameters is meaningful.  If the exception is not <code>null</code>, this means that an exception has been thrown and we can use the exception (i.e., second parameter).  Otherwise, the exception is <code>null</code><sup id="fnref:3"><a class="footnote-ref" href="#fn:3">3</a></sup> and we can use the value (i.e., first parameter). </p>
 <p>Here is a simple example where we use <code>handle</code> to replace a default value.
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>

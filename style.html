@@ -8,7 +8,7 @@
       
       
       
-        <link rel="canonical" href="https://nus-cs2030s.github.io/2627-s1/style.html">
+        <link rel="canonical" href="https://nus-cs2030.github.io/2627-s1/style.html">
       
       
         <link rel="prev" href="micro/operations.html">
@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#cs2030s-java-style-guide" class="md-skip">
+        <a href="#cs2030-java-style-guide" class="md-skip">
           Skip to content
         </a>
       
@@ -96,7 +96,7 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="index.html" title="CS2030S Programming Methodology II" class="md-header__button md-logo" aria-label="CS2030S Programming Methodology II" data-md-component="logo">
+    <a href="index.html" title="CS2030 Programming Methodology II" class="md-header__button md-logo" aria-label="CS2030 Programming Methodology II" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -110,7 +110,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            CS2030S Programming Methodology II
+            CS2030 Programming Methodology II
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -222,7 +222,7 @@
 
 <nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="index.html" title="CS2030S Programming Methodology II" class="md-nav__button md-logo" aria-label="CS2030S Programming Methodology II" data-md-component="logo">
+    <a href="index.html" title="CS2030 Programming Methodology II" class="md-nav__button md-logo" aria-label="CS2030 Programming Methodology II" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -2267,7 +2267,7 @@
 
 
 
-<h1 id="cs2030s-java-style-guide">CS2030/S Java Style Guide</h1>
+<h1 id="cs2030-java-style-guide">CS2030/S Java Style Guide</h1>
 <h2 id="why-coding-style-is-important">Why Coding Style is Important</h2>
 <p>One of the goals of CS2030/S is to move you away from the mindset that you are writing code that you will discard after it is done (<em>e.g., in CS1101S missions</em>) and you are writing code that no one else will read except you and your tutor.  CS2030/S prepares you to work in a software engineering team in many ways. One of the ways is to enforce a consistent coding style.</p>
 <p>If everyone on the team follows the same style, the intent of the programmer can become clear (<em>e.g., is this a class or a field?</em>), the code is more readable and less bug-prone (<em>e.g., see the <a href="https://www.wired.com/2014/02/gotofail/">Apple <code>goto fail</code> bug</a> for an example of buggy program due to style</em>).  Empirical studies support this:</p>
@@ -2289,7 +2289,7 @@
 <p>causes <span class="keys"><kbd class="key-tab">Tab</kbd></span> to be expanded to whitespace.</p>
 </div>
 <div class="admonition note">
-<p class="admonition-title">For CS2030S</p>
+<p class="admonition-title">For CS2030</p>
 <p>This option is already included in the <code>~/.vimrc</code> file if you follow the <a href="vim/setup.html">Vim setup guide</a>. In fact, we recommend you follow the <a href="vim/setup.html">Vim setup guide</a> instead and don't manually manage your own version of your <code>~/.vimrc</code> file.</p>
 <p>Most other source code editors have similar configurations.</p>
 </div>
@@ -2326,7 +2326,7 @@ filetype plugin indent on
 <p>To help you with indentation.</p>
 </div>
 <div class="admonition note">
-<p class="admonition-title">For CS2030S</p>
+<p class="admonition-title">For CS2030</p>
 <p>These options are already included in the <code>~/.vimrc</code> file if you follow the <a href="vim/setup.html">Vim setup guide</a>. In fact, we recommend you follow the <a href="vim/setup.html">Vim setup guide</a> instead and don't manually manage your own version of your <code>~/.vimrc</code> file.</p>
 <p>Most other source code editors have similar configurations.</p>
 </div>
@@ -2636,7 +2636,7 @@ filetype plugin indent on
 <h2 id="using-checkstyle">Using <code>checkstyle</code></h2>
 <p>To automatically check for style violations, we use a tool called <a href="http://checkstyle.org"><code>checkstyle</code></a>.</p>
 <p>Example of how to run:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>java -jar /opt/course/cs2030s/bin/checkstyle.jar -c /opt/course/cs2030s/bin/checkstyle.xml *.java
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>java -jar /opt/course/cs2030/bin/checkstyle.jar -c /opt/course/cs2030/bin/checkstyle.xml *.java
 </code></pre></div></td></tr></table></div>
 <p>The exercises and exams may have different stylecheck configurations.  See the corresponding instructions in the exercises/exam papers.</p>
 <p>Hint: put the command into a <code>bash</code> script so that you do not need to type such a long string all the time.</p>

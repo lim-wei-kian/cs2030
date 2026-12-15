@@ -8,7 +8,7 @@
       
       
       
-        <link rel="canonical" href="https://nus-cs2030s.github.io/2627-s1/30-nested-classes.html">
+        <link rel="canonical" href="https://nus-cs2030.github.io/2627-s1/30-nested-classes.html">
       
       
         <link rel="prev" href="29-immutability.html">
@@ -25,7 +25,7 @@
     
     
       
-        <title>30. Nested Class - CS2030S Programming Methodology II</title>
+        <title>30. Nested Class - CS2030 Programming Methodology II</title>
       
     
     
@@ -98,7 +98,7 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="index.html" title="CS2030S Programming Methodology II" class="md-header__button md-logo" aria-label="CS2030S Programming Methodology II" data-md-component="logo">
+    <a href="index.html" title="CS2030 Programming Methodology II" class="md-header__button md-logo" aria-label="CS2030 Programming Methodology II" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -112,7 +112,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            CS2030S Programming Methodology II
+            CS2030 Programming Methodology II
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -224,13 +224,13 @@
 
 <nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="index.html" title="CS2030S Programming Methodology II" class="md-nav__button md-logo" aria-label="CS2030S Programming Methodology II" data-md-component="logo">
+    <a href="index.html" title="CS2030 Programming Methodology II" class="md-nav__button md-logo" aria-label="CS2030 Programming Methodology II" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
-    CS2030S Programming Methodology II
+    CS2030 Programming Methodology II
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -2275,7 +2275,7 @@
 <p>A nested class is a field of the enclosing class and can access its fields and methods, including those declared as <code>private</code>.  We can keep the nested class within the abstraction barrier by declaring the nested class as <code>private</code> if there is no need for it to be exposed to the client outside the barrier.  </p>
 <p>Since the nested class can access the private fields of the enclosing class, we should introduce a nested class only if the nested class belongs to the same encapsulation as the enclosing class.  Otherwise, the enclosing class would leak its implementation details to the nested class.</p>
 <p>Take the <code>HashMap&lt;K,V&gt;</code> class for instance.  <a href="https://github.com/openjdk-mirror/jdk7u-jdk/blob/master/src/share/classes/java/util/HashMap.java">The implementation of <code>HashMap&lt;K,V&gt;</code></a> contains several nested classes, including <code>HashIterator</code>, which implement an <code>Iterator&lt;E&gt;</code> interface for iterating through the key and value pairs in the map, and an <code>Entry&lt;K,V&gt;</code> class, which encapsulates a key-value pair in the map.  Some of these classes are declared <code>private</code>, as they are only used within the <code>HashMap&lt;K,V&gt;</code> class.</p>
-<!-- !!! note "Example from CS2030S This Semester"
+<!-- !!! note "Example from CS2030 This Semester"
 
     We can take another example from your programming exercise on bank simulation.  In one of many possible designs, the subclasses of `Event`: `ArrivalEvent`, `DepartureEvent`, etc. are not used anywhere outside of `BankSimulation`.  They can be safely encapsulated within `BankSimulation` as inner classes, so that these classes can access the fields within the `BankSimulation` class, simplifying their implementation. -->
 
